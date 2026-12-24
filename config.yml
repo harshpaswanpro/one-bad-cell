@@ -1,0 +1,23 @@
+cells: 40            # in one finished stack
+stacks_a_day: 4
+days: 250
+sizes: [1, 2, 4, 5, 8, 10, 20, 40]   # 40 = no test before the finished stack
+leak_start: 0.04     # share of new cells that leak on day 1
+leak_end: 0.004      # where the share settles as the team learns
+half_life: 40        # days for the gap to halve
+bad_from: 130        # a bad batch of seals arrives
+bad_days: 15
+bad_leak: 0.03
+clamp_leak: 0.0004   # leaks caused by the final clamping, not visible before
+miss: 0.005          # chance to miss a small leak, for each cell in the tested group
+lay: 3               # minutes from here on: lay one cell
+test: 12             # connect a group, fill with air and watch the pressure
+test_cell: 0.2       # extra for each cell in the group
+open: 10             # open a group that leaks
+swap: 8              # replace one leaking cell
+clamp: 40            # clamp or release a finished stack
+final: 45            # test a finished stack
+big_test: 20         # one search step on a finished stack
+reseal: 80           # new seals for all 40 cells after opening a finished stack
+memory: 0.8          # weight kept from the day before when estimating the leak rate
+prior_cells: 100     # the first guess counts as this many cells
