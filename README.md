@@ -1,10 +1,12 @@
 # One bad cell
 
-A flow battery stack presses many thin cells together. If one cell leaks, the whole stack fails. This project simulates a workshop that builds 1,000 stacks in a year and asks when it should test for leaks. You can also find a hidden leak yourself.
+A flow battery stack presses many thin cells together. If one cell leaks, the whole stack fails. This project simulates a workshop that builds 1,000 stacks in a year and asks when it should test for leaks. You can also find a hidden leak yourself: drag two clamps along the stack, open the air valve and watch the gauge.
 
 **[Open the workshop](https://harshpaswanpro.github.io/one-bad-cell/)**
 
-![A stack of 40 cells on a bench. The left half holds pressure and is green. In the right half, a gauge shows a test that narrows down the leaking cell.](assets/stack.png)
+![A battery workshop. Two yellow clamps mark the cells to test on a stack of forty, under a large pressure gauge.](assets/hunt.jpg)
+
+![The bench building one of 1,000 stacks, with the results of four plans below.](assets/compare.jpg)
 
 ## What it found
 
@@ -31,7 +33,8 @@ A flow battery stack presses many thin cells together. If one cell leaks, the wh
 - Larger groups hide small leaks more often. A finished stack that leaks must be released, searched, given new seals and closed again.
 - The plan that changes with the leak rate uses only the leaks found on earlier days, with recent days counting more.
 - `expected()` gives the same average by formula. A test checks it against the simulation.
-- `web/` runs the same model in the browser. A test checks that it matches Python.
+- `web/model.js` runs the same model in the browser. A test checks that it matches Python.
+- `web/hall.js` and `web/stage.js` build the 3D workshop with three.js. Every texture is made in code.
 
 ```
 pip install -e ".[dev]"
