@@ -50,3 +50,5 @@ All leak rates and all times are my own guesses (`config.yml`). I had no company
 The model leaves out leaks between groups when they are joined, leaks that appear only with liquid or after months, waiting for a free test bench, and the cost of parts.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
