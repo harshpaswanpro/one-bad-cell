@@ -1,5 +1,7 @@
 # One bad cell
 
+> **When do you test a battery stack for leaks?** Testing each half takes 5.0 hours a stack. Testing every cell takes 11.9.
+
 A flow battery stack presses many thin cells together. If one cell leaks, the whole stack fails. This project simulates a workshop that builds 1,000 stacks in a year and asks when it should test for leaks. You can also find a hidden leak yourself: drag two clamps along the stack, open the air valve and watch the gauge.
 
 **[Open the workshop](https://harshpaswanpro.github.io/one-bad-cell/)**
